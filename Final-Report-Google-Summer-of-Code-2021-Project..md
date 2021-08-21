@@ -39,7 +39,7 @@ After bringing this AR project to UNITY 3D it opens endless opportunities in the
 This readme tells you about how can you kick start with the project and build & Contribute from your local machine: [Guide](https://github.com/srvsingh1962/ARDraw-MM4ME/blob/main/README.md)
 
 ## Links:
-* [AR Draw Project Doc] https://github.com/srvsingh1962/ARDraw-MM4ME/blob/main/README.md
+* [AR Draw Project Doc](https://github.com/srvsingh1962/ARDraw-MM4ME/blob/main/README.md)
 * [UNITY 3D Project Repository](https://github.com/srvsingh1962/ARDraw-MM4ME)
 * [MM4ME Parent Repository](https://github.com/mapmint/MapMint4ME)
 * [MM4ME Project Repository](https://github.com/srvsingh1962/MapMint4ME)
