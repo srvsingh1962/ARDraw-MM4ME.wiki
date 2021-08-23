@@ -23,7 +23,7 @@ AR Draw - It’s an AR experience that just lets you draw simple lines using a l
 Before this, the MapMint4ME project was introduced with Augmented Reality experiences. In the previous year, the developer implemented the AR capabilities with the MapMint4ME project in Java native code and AR core plugin.
 
 ## What we have done new or added to the project in Google Summer of Code 2021:
-Our project focused on shifting the AR experience written in native android app with java to building the AR Draw experience in UNITY 3D with the below-mentioned features and Add that to the android project as a library to it:
+Our project focused on shifting the AR experience written in native android app with java to building the AR Draw + Measure experience in UNITY 3D with the below-mentioned features and Add that to the android project as a library:
   * Drawing over the recognized plane (Horizontal or Vertical Plane).
   * Line width adjuster.
   * Video Recording while drawing.
